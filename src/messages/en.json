@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Welcome to Our Church",
+    "description": "Welcome to our church. We warmly welcome everyone."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "sermons": "Sermons",
+    "announcements": "News",
+    "gallery": "Gallery",
+    "firstVisit": "First Visit",
+    "contact": "Contact"
+  },
+  "hero": {
+    "verse": "\"The fear of the Lord is the beginning of knowledge.\"",
+    "verseRef": "Proverbs 1:7",
+    "welcome": "Everyone is Welcome",
+    "subtitle": "A church sharing God's love and grace",
+    "ctaService": "View Service Times",
+    "ctaFirstVisit": "First Time Visitor?"
+  },
+  "about": {
+    "title": "About Our Church",
+    "description": "Our church is a community based on the teachings of the Bible, sharing the gospel of Jesus Christ, loving and supporting one another. We warmly welcome everyone and hope to grow together in God's grace.",
+    "mission": "Our Mission",
+    "missionText": "To share God's love and serve so that all people may encounter our Savior Jesus Christ.",
+    "values": "Our Values",
+    "value1": "Bible-based worship",
+    "value2": "Supportive fellowship",
+    "value3": "Service to the community",
+    "disclaimer": "※ Our church has no affiliation with the Unification Church, Jehovah's Witnesses, or the Church of Jesus Christ of Latter-day Saints."
+  },
+  "services": {
+    "title": "Service Times",
+    "sundayWorship": "Sunday Worship",
+    "sundayWorshipTime": "Every Sunday 10:30 AM - 12:00 PM",
+    "sundayEvening": "Sunday Evening Service",
+    "sundayEveningTime": "Every Sunday 6:00 PM - 6:30 PM",
+    "prayerMeeting": "Prayer Meeting",
+    "prayerMeetingTime": "Every Wednesday 7:00 PM - 8:00 PM",
+    "bibleStudy": "Bible Study",
+    "bibleStudyTime": "Every Friday 7:00 PM - 8:30 PM"
+  },
+  "sermons": {
+    "title": "Sermons",
+    "latest": "Latest Sermons",
+    "viewAll": "View All Sermons",
+    "listen": "Listen",
+    "watch": "Watch"
+  },
+  "announcements": {
+    "title": "Announcements",
+    "weeklyBulletin": "Weekly Bulletin",
+    "readMore": "Read More",
+    "viewAll": "View All Announcements"
+  },
+  "gallery": {
+    "title": "Gallery",
+    "viewAll": "View All Photos"
+  },
+  "firstVisit": {
+    "title": "First Time Visitors",
+    "welcome": "Welcome! We're glad you're here.",
+    "description": "For those visiting our church for the first time, here's a guide to our worship service and how to get here. Please feel free to come as you are.",
+    "whatToExpect": "What to Expect",
+    "step1": "Check in at the welcome desk",
+    "step2": "Sing hymns together",
+    "step3": "Listen to the Bible message",
+    "step4": "Enjoy fellowship over tea",
+    "faq": "Frequently Asked Questions",
+    "faq1q": "What should I wear?",
+    "faq1a": "Come as you are! Casual attire is perfectly fine.",
+    "faq2q": "Do I need to bring anything?",
+    "faq2a": "We provide Bibles and hymnals. Just bring yourself!",
+    "faq3q": "Can I bring my children?",
+    "faq3a": "Absolutely! Children are welcome and we have programs for them."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send",
+    "address": "Address",
+    "phone": "Phone",
+    "emailLabel": "Email"
+  },
+  "footer": {
+    "copyright": "All Rights Reserved.",
+    "churchName": "Church Name"
+  }
+}

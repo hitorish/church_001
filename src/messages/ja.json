@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "教会へようこそ",
+    "description": "私たちの教会へようこそ。すべての方を温かくお迎えいたします。"
+  },
+  "nav": {
+    "home": "ホーム",
+    "about": "教会紹介",
+    "services": "集会案内",
+    "sermons": "メッセージ",
+    "announcements": "お知らせ",
+    "gallery": "アルバム",
+    "firstVisit": "初めての方へ",
+    "contact": "お問い合わせ"
+  },
+  "hero": {
+    "verse": "「主を恐れることは知識の初めである。」",
+    "verseRef": "箴言 1:7",
+    "welcome": "すべての方を歓迎いたします",
+    "subtitle": "神様の愛と恵みを分かち合う教会",
+    "ctaService": "礼拝案内を見る",
+    "ctaFirstVisit": "初めての方へ"
+  },
+  "about": {
+    "title": "教会紹介",
+    "description": "私たちの教会は、聖書の教えに基づき、イエス・キリストの福音を伝え、互いに愛し合い、支え合う共同体です。すべての方を温かくお迎えし、共に神様の恵みの中で成長していくことを願っています。",
+    "mission": "私たちの使命",
+    "missionText": "神様の愛を伝え、すべての人々が救い主イエス・キリストに出会えるように仕えること。",
+    "values": "大切にしていること",
+    "value1": "聖書に基づいた礼拝",
+    "value2": "互いに支え合う交わり",
+    "value3": "地域社会への奉仕",
+    "disclaimer": "※当教会は統一教会、エホバの証人、モルモン教とは一切関係ありません。"
+  },
+  "services": {
+    "title": "集会案内",
+    "sundayWorship": "主日礼拝",
+    "sundayWorshipTime": "毎週日曜日 午前10:30〜12:00",
+    "sundayEvening": "日曜夕拝",
+    "sundayEveningTime": "毎週日曜日 午後6:00〜6:30",
+    "prayerMeeting": "祈祷会",
+    "prayerMeetingTime": "毎週水曜日 午後7:00〜8:00",
+    "bibleStudy": "聖書勉強会",
+    "bibleStudyTime": "毎週金曜日 午後7:00〜8:30"
+  },
+  "sermons": {
+    "title": "メッセージ",
+    "latest": "最新のメッセージ",
+    "viewAll": "すべてのメッセージを見る",
+    "listen": "聴く",
+    "watch": "観る"
+  },
+  "announcements": {
+    "title": "お知らせ",
+    "weeklyBulletin": "週報",
+    "readMore": "続きを読む",
+    "viewAll": "すべてのお知らせを見る"
+  },
+  "gallery": {
+    "title": "アルバム",
+    "viewAll": "すべての写真を見る"
+  },
+  "firstVisit": {
+    "title": "初めての方へ",
+    "welcome": "ようこそ！初めての方も大歓迎です。",
+    "description": "初めて教会に来られる方のために、礼拝の流れやアクセス方法をご案内いたします。どうぞお気軽にお越しください。",
+    "whatToExpect": "礼拝の流れ",
+    "step1": "受付でお名前をお伝えください",
+    "step2": "賛美歌を一緒に歌いましょう",
+    "step3": "聖書のメッセージを聴きます",
+    "step4": "お茶の時間で交流しましょう",
+    "faq": "よくある質問",
+    "faq1q": "服装はどうすればいいですか？",
+    "faq1a": "普段着でお気軽にお越しください。",
+    "faq2q": "持ち物は必要ですか？",
+    "faq2a": "聖書と賛美歌集は教会でお貸しします。手ぶらでお越しいただけます。",
+    "faq3q": "子どもを連れて行っても大丈夫ですか？",
+    "faq3a": "はい、大歓迎です。子ども向けのプログラムもあります。"
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "name": "お名前",
+    "email": "メールアドレス",
+    "message": "メッセージ",
+    "send": "送信する",
+    "address": "住所",
+    "phone": "電話番号",
+    "emailLabel": "メール"
+  },
+  "footer": {
+    "copyright": "All Rights Reserved.",
+    "churchName": "Church Name"
+  }
+}

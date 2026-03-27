@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "교회에 오신 것을 환영합니다",
+    "description": "우리 교회에 오신 것을 환영합니다. 모든 분을 따뜻하게 맞이합니다."
+  },
+  "nav": {
+    "home": "홈",
+    "about": "교회소개",
+    "services": "예배안내",
+    "sermons": "설교",
+    "announcements": "공지사항",
+    "gallery": "앨범",
+    "firstVisit": "처음 오시는 분",
+    "contact": "문의하기"
+  },
+  "hero": {
+    "verse": "\"여호와를 경외하는 것이 지식의 근본이거늘\"",
+    "verseRef": "잠언 1:7",
+    "welcome": "모든 분을 환영합니다",
+    "subtitle": "하나님의 사랑과 은혜를 나누는 교회",
+    "ctaService": "예배 안내 보기",
+    "ctaFirstVisit": "처음 오시는 분"
+  },
+  "about": {
+    "title": "교회 소개",
+    "description": "우리 교회는 성경의 가르침에 기반하여 예수 그리스도의 복음을 전하고, 서로 사랑하며 돌보는 공동체입니다. 모든 분을 따뜻하게 맞이하며, 함께 하나님의 은혜 안에서 성장해 나가기를 소망합니다.",
+    "mission": "우리의 사명",
+    "missionText": "하나님의 사랑을 전하고, 모든 사람이 구주 예수 그리스도를 만날 수 있도록 섬기는 것.",
+    "values": "소중히 여기는 것",
+    "value1": "성경에 기반한 예배",
+    "value2": "서로 돌보는 교제",
+    "value3": "지역사회를 향한 섬김",
+    "disclaimer": "※ 본 교회는 통일교, 여호와의 증인, 몰몬교와 일절 관계가 없습니다."
+  },
+  "services": {
+    "title": "예배 안내",
+    "sundayWorship": "주일예배",
+    "sundayWorshipTime": "매주 일요일 오전 10:30~12:00",
+    "sundayEvening": "주일 저녁예배",
+    "sundayEveningTime": "매주 일요일 오후 6:00~6:30",
+    "prayerMeeting": "기도회",
+    "prayerMeetingTime": "매주 수요일 오후 7:00~8:00",
+    "bibleStudy": "성경공부",
+    "bibleStudyTime": "매주 금요일 오후 7:00~8:30"
+  },
+  "sermons": {
+    "title": "설교",
+    "latest": "최신 설교",
+    "viewAll": "모든 설교 보기",
+    "listen": "듣기",
+    "watch": "보기"
+  },
+  "announcements": {
+    "title": "공지사항",
+    "weeklyBulletin": "주보",
+    "readMore": "더 보기",
+    "viewAll": "모든 공지 보기"
+  },
+  "gallery": {
+    "title": "앨범",
+    "viewAll": "모든 사진 보기"
+  },
+  "firstVisit": {
+    "title": "처음 오시는 분",
+    "welcome": "환영합니다! 처음 오시는 분도 대환영입니다.",
+    "description": "처음 교회에 오시는 분을 위해 예배 순서와 오시는 방법을 안내해 드립니다. 편안한 마음으로 오세요.",
+    "whatToExpect": "예배 순서",
+    "step1": "안내데스크에서 이름을 알려주세요",
+    "step2": "함께 찬양합니다",
+    "step3": "성경 말씀을 듣습니다",
+    "step4": "차 한잔하며 교제합니다",
+    "faq": "자주 묻는 질문",
+    "faq1q": "복장은 어떻게 하면 되나요?",
+    "faq1a": "편한 복장으로 오시면 됩니다.",
+    "faq2q": "준비물이 필요한가요?",
+    "faq2a": "성경과 찬송가는 교회에서 빌려드립니다. 빈손으로 오셔도 됩니다.",
+    "faq3q": "아이를 데리고 가도 되나요?",
+    "faq3a": "네, 대환영입니다. 어린이를 위한 프로그램도 있습니다."
+  },
+  "contact": {
+    "title": "문의하기",
+    "name": "이름",
+    "email": "이메일",
+    "message": "메시지",
+    "send": "보내기",
+    "address": "주소",
+    "phone": "전화번호",
+    "emailLabel": "이메일"
+  },
+  "footer": {
+    "copyright": "All Rights Reserved.",
+    "churchName": "Church Name"
+  }
+}
